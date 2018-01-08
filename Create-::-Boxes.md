@@ -14,8 +14,8 @@ End_Create
 
 **Box Styles:**
 
-* NoBox
-* Cube
-* Ortho
+* [NoBox](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-NoBox)
+* [Cube](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-Cube)
+* [Ortho](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-Ortho)
 * Triclinic
 * FromFile
