@@ -7,7 +7,7 @@ The set command is used for defining and modifying general simulation variables 
   Set (variable) [variable value]
 ```
 
-
+**Modifiable Variables:**
 
 * DistUnits
 * [Cycles](https://github.com/mrnucleation/ClassyMC/wiki/Set-::-Cycles)
