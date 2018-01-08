@@ -1,0 +1,9 @@
+## Box :: NoBox
+
+The NoBox style of simulation box is an unbound and non-periodic simulation box.  This box only contains the coordinate arrays 
+
+This style can be used in conjunction with the constraint objects create hard walled boxes, cluster systems, or other systems where a boundary condition besides a standard periodic box condition is required.
+
+
+## Modifiable parameters
+
