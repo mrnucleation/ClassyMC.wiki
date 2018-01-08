@@ -1,7 +1,6 @@
 ## Create :: Boxes
 
-This command generates the simulation boxes that will
-
+This command generates the simulation boxes that will be used in the current simulation. The user may generate as many boxes as they wish. 
 
 **Format:**
 ``` 
