@@ -3,7 +3,7 @@
 The set command is used for defining and modifying general simulation variables such as the total length of the simulation, units of measurement for all output, etc. 
 
 * DistUnits
-* Cycles
+* [Cycles](https://github.com/mrnucleation/ClassyMC/wiki/Set-::-Cycles)
 * EnergyUnits
-* Moves
+* [Moves](https://github.com/mrnucleation/ClassyMC/wiki/Set-::-Moves)
 * NeighSkin
