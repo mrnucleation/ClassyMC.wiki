@@ -18,4 +18,5 @@ End_Create
 * [Cube](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-Cube)
 * [Ortho](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-Ortho)
 * Triclinic
-* FromFile
+* [FromFile](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-FromFile)
+
