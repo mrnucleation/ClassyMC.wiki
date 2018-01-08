@@ -1,6 +1,6 @@
 ### Set :: Moves
 
-The moves parameter will determine how many Monte Carlo moves to perform each simulation cycle. To make a cycle roughly equivalent to one Molecular Dynamics time step, set the number of moves per cycle equal to the number of particles in the system. The total number of cycles can 
+The moves parameter will determine how many Monte Carlo moves to perform each simulation cycle. To make a cycle roughly equivalent to one Molecular Dynamics time step, set the number of moves per cycle equal to the number of particles in the system. 
 
 
 **Example:**
