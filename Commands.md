@@ -1,6 +1,6 @@
-## Basic Commands
+### Basic Commands
 
-* set
+*[Set](f)
 * create
 * modify
 * sampling type
