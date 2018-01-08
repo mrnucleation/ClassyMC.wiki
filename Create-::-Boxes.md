@@ -1,5 +1,6 @@
 ## Create :: Boxes
 
+This command generates the simulation boxes that will
 
 
 **Format:**
@@ -18,3 +19,4 @@ End_Create
 * Cube
 * Ortho
 * Triclinic
+* FromFile
