@@ -1,6 +1,6 @@
 ### Basic Commands
 
-* [Set](f)
+* [Set](https://github.com/mrnucleation/ClassyMC/wiki/set)
 * create
 * modify
 * sampling type
