@@ -4,7 +4,7 @@ The cube style of simulation box is a orthogonal periodic box where all sides ha
 
 ## Parent Classes
 
-1. Template
+1. BoxTemplate
 2. NoBox
 
 ## Modifiable parameters
