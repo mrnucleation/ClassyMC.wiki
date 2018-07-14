@@ -14,7 +14,7 @@ Create Moves
 End_Create
 ```
 
-**Box Styles:**
+**Move Styles:**
 
 * [NoBox](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-NoBox)
 * [Cube](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-Cube)
