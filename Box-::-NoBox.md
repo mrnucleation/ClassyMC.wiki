@@ -10,4 +10,4 @@ This style can be used in conjunction with the constraint objects create hard wa
 * ChemPotential
 * Temperature
 * Pressure
-* Buildfreq
+* BuildFreq
