@@ -8,3 +8,8 @@ The cube style of simulation box is a orthogonal periodic box where all sides ha
 2. NoBox
 
 ## Modifiable parameters
+
+* ChemPotential
+* Temperature
+* Pressure
+* BuildFreq
