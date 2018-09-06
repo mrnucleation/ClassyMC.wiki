@@ -14,4 +14,4 @@ This must be set by the user.  It is recommended to use Metropolis as a default.
 * [Metropolis](https://github.com/mrnucleation/ClassyMC/wiki/SamplingType-::-Metropolis)
 * [Min](https://github.com/mrnucleation/ClassyMC/wiki/SamplingType-::-Min)
 * Umbrella
-* UmbrellaWHAM
+* [UmbrellaWHAM](https://github.com/mrnucleation/ClassyMC/wiki/SamplingType-::-UmbrellaWHAM)
