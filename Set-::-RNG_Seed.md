@@ -16,4 +16,4 @@ If a negative number is given, then the seed will be generated from the system c
 ```
 
 
-Note: If ran in parallel, each simulation thread is given a unique seed to avoid redundant simulations.  This seed is given by the formula.  (N Process) * (Initial Seed) + (Thread ID)
+Note: If ran in parallel, each simulation thread is given a unique seed to avoid redundant simulations.  This seed is given by the formula.  (N Process) * (Initial Seed) + (Thread ID). 
