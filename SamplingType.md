@@ -8,3 +8,10 @@ This must be set by the user.  It is recommended to use Metropolis as a default.
 ```
   SamplingType (Sampling Style)
 ```
+
+## Sampling Styles
+
+* Metropolis
+* Min
+* Umbrella
+* UmbrellaWHAM
