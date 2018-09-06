@@ -2,6 +2,8 @@
 
 The SamplingType command controls the style of simulation to be performed.  This variable allows one to switch between traditional MMC sampling (IE Metropolis based sampling) or to choose one of several other acceptance rules or sampling methods.  
 
+This must be set by the user.  It is recommended to use Metropolis as a default. 
+
 **Format:**
 ```
   SamplingType (Sampling Style)
