@@ -6,3 +6,7 @@ Most commonly used MMC sampling scheme.  This uses the Metropolis-Hastings accep
 ```
   SamplingType Metropolis
 ```
+
+## Modifiable parameters
+
+(None)
