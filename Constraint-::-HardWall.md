@@ -4,7 +4,7 @@ The HardWall constraint as it's name suggests creates a physical barrier that pr
 
 **Format:**
 ```
-  HardWall (
+  HardWall (x, y, or z) (low bound) (high bound) 
 ```
 
 **Example:**
