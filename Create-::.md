@@ -1,0 +1,21 @@
+## Create :: Constraint
+
+This command applies a set of constraints that will be used during the simulation.  These constraints are move rejection criteria that can be used to force the simulation to sample system configurations.
+
+For example one can apply a hard wall constraint that will reject any move that will take a particle beyond the specified distance.  
+
+**Format:**
+``` 
+Create Constraint (Box Number) 
+    (Constraint 1 Style)
+    (Constraint 2 Style)
+      ...
+    (Constraint N Style)
+End_Create
+```
+
+** Constraint Styles:**
+
+* [DistanceCriteria]()
+* [HardWall]()
+
