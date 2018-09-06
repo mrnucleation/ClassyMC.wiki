@@ -5,7 +5,7 @@ The set command is used for defining and modifying general simulation variables 
 
 **Format:**
 ```
-  Modify (object type) (object number) (object specific commands)
+  Modify (object type) (object ID) (object specific commands)
 ```
 
 For a list of commands that modify can be used for, please see each specific structure for it's own variable list. 
