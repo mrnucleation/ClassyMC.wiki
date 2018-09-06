@@ -4,7 +4,7 @@
 
 **Format:**
 ```
-  SamplingType Min
+  SamplingType UmbrellaWHAM
 ```
 
 ## Modifiable parameters
