@@ -7,5 +7,7 @@ This style can be used in conjunction with the constraint objects create hard wa
 
 ## Modifiable parameters
 
-* ChemPot
+* ChemPotential
 * Temperature
+* Pressure
+* Buildfreq
