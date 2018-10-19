@@ -44,7 +44,36 @@ The DetailedECalc function is called at the beginning and end of the simulation 
 
 ### DiffECalc
 
-The DiffECalc routine is the one called in the middle of the simulation to get the difference in energy between the current state of the system and the state of the system after the proposed move.  It is recommended that this function is streamlined and optimized since this is typically one of the most computationally expensive parts of the code.  In addition the code must be able to handle the various perturbation types that will be passed into it.  
+The DiffECalc routine is the one called in the middle of the simulation to get the difference in energy between the current state of the system and the state of the system after the proposed move. The subroutine
+
+```
+  subroutine DiffECalc(self, curbox, disp, tempList, tempNNei, E_Diff, accept)
+    implicit none
+    class(forcefield), intent(inout) :: self
+    class(simBox), intent(inout) :: curbox  <-The Simulation Box Class that 
+    class(Perturbation), intent(in) :: disp(:) <-Perturbation passed in from the MC Move
+    integer, intent(in) :: tempList(:,:), tempNNei(:) <-Temporary Neighbor Lists for large changes in the system
+    real(dp), intent(inOut) :: E_Diff 
+    logical, intent(out) :: accept  <--Accept/Reject flag.  Can be used for early rejection schemes.
+```
+It is recommended that this function is streamlined and optimized since this is typically one of the most computationally expensive parts of the code. Since different moves will pass different Perturbation types this function must be able to handle a different perturbation type in order to work with the full Classy Library of moves.  An example of a way to handle the perturbation type is this is
+```
+    select type(disp)
+      class is(Displacement)
+         call self % ShiftECalc_Single(curbox, disp, E_Diff, accept)
+
+      class is(Addition)
+!         write(*,*) size(tempList)
+         call self % NewECalc(curbox, disp, tempList, tempNNei, E_Diff, accept)
+
+      class is(Deletion)
+         call self % OldECalc(curbox, disp, E_Diff)
+
+      class default
+        write(*,*) "Unknown Perturbation Type Encountered by the LJ_Cut Pair Style."
+    end select
+```
+
 
 ## Adding the new forcefield to Script_FieldType.f90
 
