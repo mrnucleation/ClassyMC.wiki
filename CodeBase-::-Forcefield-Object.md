@@ -84,6 +84,8 @@ The ProcessIO handles input passed into the function from the Forcefield blocks 
     character(len=maxLineLen), intent(in) :: line
 ```
 
+IO can be handled using the library of string manipulation functions provided with Classy. 
+
 ### Prologue (Optional)
 
 The Prologue function is intrinsic to all object types within the Classy code base.  This function is called at the start of the simulation and can be used to export information from this module to the screen or perform pre-simulation analysis
