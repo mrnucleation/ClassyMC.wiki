@@ -12,7 +12,7 @@ This makes the new forcefield type polymorphic to the template class and allows 
 Next the user must redirect the inherited the routine pointers to the ones contained within this module.
 
 ```
- type, extends(forcefield) :: !Your Forcefield Name Here
+ type, extends(forcefield) :: YourTypeNameHere
     !Forcefield specific tables and variables go here.
     contains
       procedure, pass :: Constructor => !Your Forcefield's constructor
@@ -25,6 +25,9 @@ Next the user must redirect the inherited the routine pointers to the ones conta
 From here the user can write their forcefield. The only thing left to get it working with the code is to simply add it to the corresponding input file so that it can be created from a Classy input script.  For forcefields this would be located in Script_FieldType.f90
 
 ```
+  Use MyForcefieldsModule, only: YourTypeNameHere
+
+
   case("my_new_awesome_forcefield")
      allocate( YourTypeNameHere :: EnergyCalculator(FFNum) % Method)
 ```
