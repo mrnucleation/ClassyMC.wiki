@@ -15,7 +15,7 @@ To create a valid sampling class at a minimum the MakeDecision and ProcessIO fun
   end type
 ```
 
-## Required Function and Subroutine Information
+## Required and Optional Subroutine Information
 
 
 ### MakeDecision
