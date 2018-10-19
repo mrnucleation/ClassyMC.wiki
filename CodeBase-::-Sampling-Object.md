@@ -12,6 +12,9 @@ To create a valid sampling class at a minimum the MakeDecision and ProcessIO fun
  type, extends(AcceptRule) :: YourTypeNameHere
     !Accept specific tables and variables go here.
     contains
+       procedure, pass :: MakeDecision => 
+       procedure, pass :: Maintenance => 
+       procedure, pass :: ProcessIO => 
   end type
 ```
 
@@ -48,7 +51,7 @@ The UpdateStatistics subroutine is not required for all types of sampling, but f
     logical, intent(in) :: accept
 ```
 
-In this context the accept flag is passed into the function and tells the subroutine if the last Monte Carlo move has been accepted or rejected. From this the functio
+In this context the accept flag is passed into the function and tells the subroutine if the last Monte Carlo move has been accepted or rejected. From this the function decides how it will update it's information.
 
 ### ProcessIO
 
