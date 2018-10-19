@@ -42,3 +42,4 @@ end_forcefieldtype
 
 It would create your forcefield function and run the code contained within it.  That's it!  
 
+For a list of required functions for a given object type, please see the subsections of the wiki that go into detail. 
