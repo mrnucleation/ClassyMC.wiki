@@ -37,7 +37,6 @@ The MakeDecision function is called after each Monte Carlo move to determine if 
 
 E_Diff is the energy difference associated with the move, inProb is the generation probability passed in by the move,  disp contains the Perturbation information, trialBox is the simulation box information, and accept is a logical flag returned to the move which accepts the move if true or rejects the move if false.
 
-Since
 
 ### UpdateStatistics (Optional)
 
