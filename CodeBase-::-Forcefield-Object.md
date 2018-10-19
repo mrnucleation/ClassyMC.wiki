@@ -21,15 +21,32 @@ To create a valid forcefield class at a minimum the Constructor, DetailedECalc, 
 
 ## Required Function and Subroutine Information
 
-The Constructor class is used to allocate any tables or variables that are unique to this forcefield. This function takes no arguments and thus should be able to gather any information it needs through common module information (IE the information about molecule types and topology from Common_MolData.f90) or from it's own internal information. 
+### Constructor
+
+The Constructor class is used to allocate any tables or variables that are unique to this forcefield. This function takes no arguments and thus should be able to gather any information it needs through common module information (IE the information about molecule types and topology from Common_MolData.f90) or from it's own internal information.  The required subroutine header
 ```
   subroutine Constructor(self)
-    class(forcefield), intent(inout) :: self
+    class(YourClassTypeHere), intent(inout) :: self
 ```
 
-The DetailedECalc function is called the beginning and end of the simulation to compute the initial and final energy of the system. This function should be designed to return the complete 
+### DetailedECalc
 
-From here the user can write their forcefield. The only thing left to get it working with the code is to simply add it to the corresponding input file so that it can be created from a Classy input script.  For forcefields this would be located in Script_FieldType.f90
+The DetailedECalc function is called at the beginning and end of the simulation to compute the initial and final energy of the system. This function should be designed to return the complete energy of the system
+
+```
+  subroutine DetailedECalc(self, curbox, E_T, accept)
+    implicit none
+    class(forcefield), intent(inout) :: self
+    class(simBox), intent(inout) :: curbox
+    real(dp), intent(inout) :: E_T
+    logical, intent(out) :: accept
+```
+
+### DiffECalc
+
+The DiffECalc routine is the one called in the middle of the simulation to get the difference in energy between the current state of the system and the state of the system after the proposed move.  It is recommended that this function is streamlined and optimized since this is typically one of the most computationally expensive parts of the code.  In addition the code must be able to handle the various perturbation types that will be passed into it.  
+
+## Adding the new forcefield to Script_FieldType.f90
 
 ```
   Use MyForcefieldsModule, only: YourTypeNameHere
