@@ -2,14 +2,40 @@ Classy was designed in an object oriented manner in make it easier for users to 
 
 To begin writing a module,  the user needs to import the base template for the type of module (I.E. MC Move, Forcefield, etc.) they are creating. This is simply done by using the "extend" flag when defining the type. For example for a new Forcefield one would use these lines
 
-`
+```
   use Template_ForceField, only: ForceField
   type, extends(forcefield) :: !Your Forcefield Name Here
-`
+```
 
-Next the user must write the 
-`
-   procedure, pass :: Constructor => Constructor_LJ_Cut
-   procedure, pass :: DetailedECalc => Detailed_LJ_Cut
-   procedure, pass :: DiffECalc => DiffECalc_LJ_Cut
-`
+This makes the new forcefield type polymorphic to the template class and allows the code to use this forcefield interchangeably.
+
+Next the user must redirect the inherited the routine pointers to the ones contained within this module.
+
+```
+ type, extends(forcefield) :: !Your Forcefield Name Here
+    !Forcefield specific tables and variables go here.
+    contains
+      procedure, pass :: Constructor => !Your Forcefield's constructor
+      procedure, pass :: DetailedECalc => !Your Forcefield's Detailed Energy Function
+      procedure, pass :: DiffECalc => !Your Forcefield's Difference Energy Function
+      procedure, pass :: ProcessIO => !Your Forcefield's Input/Output Processing Function
+  end type
+```
+
+From here the user can write their forcefield. The only thing left to get it working with the code is to simply add it to the corresponding input file so that it can be created from a Classy input script.  For forcefields this would be located in Script_FieldType.f90
+
+```
+  case("my_new_awesome_forcefield")
+     allocate( YourTypeNameHere :: EnergyCalculator(FFNum) % Method)
+```
+
+Please note in the 'case' block the string must be lower case. The string contained in the case statement is the command used to call your forcefield from the input script.  Now if someone were to write
+
+```
+forcefieldtype
+  My_New_Awesome_Forcefield
+end_forcefieldtype
+```
+
+It would create your forcefield function and run the code contained within it.  That's it!  
+
