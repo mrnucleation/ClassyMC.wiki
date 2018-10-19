@@ -82,7 +82,7 @@ The Epilogue function is intrinsic to all object types within the Classy code ba
     class(YourClassTypeHere), intent(inout) :: self
 ```
 
-## Adding the new forcefield to Script_FieldType.f90
+## Adding the new forcefield to Script_Sampling.f90
 
 ```
   Use MySamplingModule, only: YourTypeNameHere
