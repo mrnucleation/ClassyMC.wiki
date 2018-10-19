@@ -73,7 +73,33 @@ It is recommended that this function is streamlined and optimized since this is 
         write(*,*) "Unknown Perturbation Type Encountered by the LJ_Cut Pair Style."
     end select
 ```
+### ProcessIO
 
+The ProcessIO handles input passed into the function from the Forcefield blocks in the input script.  This is used to assign forcefield parameters
+```
+  subroutine ProcessIO(self, line)
+    use Input_Format, only: maxLineLen
+    implicit none
+    class(forcefield), intent(inout) :: self
+    character(len=maxLineLen), intent(in) :: line
+```
+
+### Prologue (Optional)
+
+The Prologue function is intrinsic to all object types within the Classy code base.  This function is called at the start of the simulation and can be used to export information from this module to the screen or perform pre-simulation analysis
+
+```
+  subroutine Prologue(self)
+    class(YourClassTypeHere), intent(inout) :: self
+```
+
+### Epilogue (Optional)
+
+The Epilogue function is intrinsic to all object types within the Classy code base.  This function is called at the end of the simulation and can be used to export information from this module to the screen or perform post-simulation analysis
+```
+  subroutine Prologue(self)
+    class(YourClassTypeHere), intent(inout) :: self
+```
 
 ## Adding the new forcefield to Script_FieldType.f90
 
