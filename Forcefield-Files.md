@@ -37,8 +37,8 @@ molecule 1
 
   atoms
     1
-    1
-    1
+    2
+    2
   end_atoms
 
   bonds
