@@ -21,9 +21,13 @@ atomdef
   "O"  16.00
 end_atomdef
 ```
-This must be given as a command block which is closed by the corresponding end_ command.  The code automatically determines the number of atom types from the number of non-empty lines specified. 
+This must be given as a command block which is closed by the corresponding end_ command.  The code automatically determines the number of atom types from the number of non-empty lines specified. The user may also specify the units that various physical parameter are given in using the **units** command before opening a command block. For example to set the angle units to degrees the command would be
+  
+```
+units angle deg
+```
 
-The define commands currently supported are
+For a list of units types one can set see the units page for more info.  The define commands currently supported are
 
 * AtomDef
 * BondDef
@@ -33,20 +37,18 @@ For details on what can be defined in each block please see the documentation fo
 
 ```
 bonddef
-#  harmonic 1.0 1.0
-  ridgid 1.0
+#  Bond Style - r_eq
+  ridgid 0.9572
 end_bonddef
 
-units angle deg
+
 
 AngleDef
-#  harmonic 1.0 1.0
+#  Angle Style - theta_eq
   ridgid 104.52
 End_AngleDef
 ```
 
-
-The user may also specify the units that various physical parameter are given in using the **units** command.  
 
 
 
