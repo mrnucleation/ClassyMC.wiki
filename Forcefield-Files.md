@@ -4,9 +4,9 @@ The forcefield file is not only where the atomic interaction equations are set. 
 
 ## File Format
 
-The Classy Forcefield format is free form in the sense that white space is generally ignored.  Comments can be made using the # character.  Comments can be added to the end of a line containing actual input as well as used to tell Classy to ignore the entire line.
+The Classy Forcefield format is free form in the sense that white space is generally ignored.  Comments can be made using the # character.  Comments can be added to the end of a line containing actual input as well as used to tell Classy to ignore the entire line.  Commands are not case sensitive unless placed in quotation marks.  However, these are generally reserved for file paths. 
 
-Each Classy Forcefield file must start with the line that specifies the number of
+Each Classy Forcefield file must start with the line that specifies the number of molecule types to expect.
 
 ```
 moleculetypes (number of types)
