@@ -99,4 +99,12 @@ forcefield 1
 end_forcefield
 ```
 
-The specific parameters are dependent on the forcefield type so please see the page for the desired forcefield.
+The specific parameters are dependent on the forcefield type so please see the page for the desired forcefield. 
+
+The file can now be saved and imported into your main input script using the command
+
+```
+ForceField "TIP3PForcefield.clFF"
+```
+
+Which loads the specified forcefield file. 
