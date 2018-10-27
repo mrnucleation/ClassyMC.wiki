@@ -16,8 +16,3 @@ End_Create
 
 **Move Styles:**
 
-* [NoBox](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-NoBox)
-* [Cube](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-Cube)
-* [Ortho](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-Ortho)
-* Triclinic
-* [FromFile](https://github.com/mrnucleation/ClassyMC/wiki/Box-::-FromFile)
