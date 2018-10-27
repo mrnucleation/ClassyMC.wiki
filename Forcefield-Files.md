@@ -29,7 +29,26 @@ The define commands currently supported are
 * BondDef
 * AngleDef
 
-For details on what can be defined in each block please see the documentation for each define type. The user may also specify the units that various physical parameter are given in using the **units** command
+For details on what can be defined in each block please see the documentation for each define type. For the purposes of this page, let's assume one wishes to define the TIP3P water model which has 1 bond type (O-H) and 1 angle type (H-O-H)
+
+```
+bonddef
+#  harmonic 1.0 1.0
+  ridgid 1.0
+end_bonddef
+
+units angle deg
+
+AngleDef
+#  harmonic 1.0 1.0
+  ridgid 104.52
+End_AngleDef
+```
+
+
+The user may also specify the units that various physical parameter are given in using the **units** command.  
+
+
 
 ```
 molecule 1
