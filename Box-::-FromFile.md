@@ -1,6 +1,6 @@
 ## Box :: FromFile
 
-The FromFile loads the box style, dimensions, and atomic positions from the specified
+The FromFile loads the box style, dimensions, and atomic positions from the specified input file. 
 
 Format:
 ```
