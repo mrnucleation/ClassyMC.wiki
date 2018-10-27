@@ -31,3 +31,23 @@ The define commands currently supported are
 
 For details on what can be defined in each block please see the documentation for each define type. The user may also specify the units that various physical parameter are given in using the **units** command
 
+```
+molecule 1
+  RegrowthType Simple
+
+  atoms
+    1
+    1
+    1
+  end_atoms
+
+  bonds
+    1   1 2
+    1   1 3
+  end_bonds
+
+  angles
+    1    2 1 3
+  end_angles
+end_molecule
+```
