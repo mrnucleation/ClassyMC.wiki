@@ -29,5 +29,5 @@ The define commands currently supported are
 * BondDef
 * AngleDef
 
-For details on what can be defined in each block please see the documentation for each define type. The user may also specify the units that various physical parameter are given in using the *units* command
+For details on what can be defined in each block please see the documentation for each define type. The user may also specify the units that various physical parameter are given in using the **units** command
 
