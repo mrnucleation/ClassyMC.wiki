@@ -2,8 +2,32 @@
 
 The forcefield file is not only where the atomic interaction equations are set.  It is also where the molecular information such as bond topology, angle information, etc. is defined. 
 
-## Format
+## File Format
 
-'''
+The Classy Forcefield format is free form in the sense that white space is generally ignored.  Comments can be made using the # character.  Comments can be added to the end of a line containing actual input as well as used to tell Classy to ignore the entire line.
+
+Each Classy Forcefield file must start with the line that specifies the number of
+
+```
 moleculetypes (number of types)
-'''
+```
+
+This may be changed to be less strict in later versions, but for now it is used by the code for allocation purposes. After the number of molecules has been set a series of commands can be called to begin defining various aspects of a given molecule's geometry. For example to define atom types for water the command would be
+
+```
+atomdef
+#  Element - Atomic Mass
+  "H"  1.008
+  "O"  16.00
+end_atomdef
+```
+This must be given as a command block which is closed by the corresponding end_ command.  The code automatically determines the number of atom types from the number of non-empty lines specified. 
+
+The define commands currently supported are
+
+* AtomDef
+* BondDef
+* AngleDef
+
+For details on what can be defined in each block please see the documentation for each define type. The user may also specify the units that various physical parameter are given in using the *units* command
+
