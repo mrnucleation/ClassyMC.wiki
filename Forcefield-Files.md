@@ -49,8 +49,7 @@ AngleDef
 End_AngleDef
 ```
 
-
-
+Once the types have been defined we can now define the molecule topology.  So for the TIP3P water model we need to define 3 atoms (2 H and 1 O atoms), 2 bonds (2 H-O bonds), and 1 angle (H-O-H).  In addition we must define the **RegrowthType** command which is used to inform various swap algorithms how to create the coordinates for a newly created molecule.  The default is the "simple" classification which is used for molecules that have a single central atom and anywhere from 0 to 4 side atoms. (IE, Monoatomic species, H2O, CH4, CCl4, NH3, etc.)  Water falls into this category where the O is the central atom and the two H atoms are the side atoms.  Therefore this is sufficient for these purposes. 
 
 ```
 molecule 1
@@ -72,3 +71,6 @@ molecule 1
   end_angles
 end_molecule
 ```
+
+For a list of RegrowthTypes please see the corresponding page.
+
