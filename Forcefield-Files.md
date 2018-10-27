@@ -56,21 +56,32 @@ molecule 1
   RegrowthType Simple
 
   atoms
+   #AtomType
     1
     2
     2
   end_atoms
 
   bonds
+   #BondType -  Member1 Member2
     1   1 2
     1   1 3
   end_bonds
 
   angles
+   #AngleType -  Member1 Member2 Member3
     1    2 1 3
   end_angles
 end_molecule
 ```
 
-For a list of RegrowthTypes please see the corresponding page.
+For a list of RegrowthTypes please see the corresponding page.  
 
+That's it for the molecule definitions!
+
+
+```
+forcefieldtype
+  LJ_Q_Cut
+end_forcefieldtype
+```
