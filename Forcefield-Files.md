@@ -12,7 +12,7 @@ Each Classy Forcefield file must start with the line that specifies the number o
 moleculetypes (number of types)
 ```
 
-This may be changed to be less strict in later versions, but for now it is used by the code for allocation purposes. After the number of molecules has been set a series of commands can be called to begin defining various aspects of a given molecule's geometry. For example to define atom types for water the command would be
+This may be changed to be less strict in later versions, but for now it is used by the code for allocation purposes. After the number of molecules has been set a series of commands can be called to begin defining various aspects of a given molecule's geometry. For example to define atom types for a TIP3P water model the command would be
 
 ```
 atomdef
