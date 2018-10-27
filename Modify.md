@@ -1,7 +1,6 @@
 ### Modify
 
-The set command is used for defining and modifying general simulation variables such as the total length of the simulation, units of measurement for all output, etc. 
-
+The modify command is used for modifying an object's attributes.  For example this can be used to set the temperature of a simulation box, modify sampling parameters, change constraint variables, etc.
 
 **Format:**
 ```
