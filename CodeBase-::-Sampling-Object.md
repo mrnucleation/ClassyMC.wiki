@@ -40,7 +40,7 @@ E_Diff is the energy difference associated with the move, inProb is the generati
 
 ### UpdateStatistics (Optional)
 
-The UpdateStatistics subroutine is not required for all types of sampling, but for types that require information to be tabulated (IE the UmbrellaWHAM method requires a histogram of the number of times a given bin has been sampling) this function is used to keep track of these statistics.  This function is called after every move.
+The UpdateStatistics subroutine is not required for all types of sampling, but for types that require information to be tabulated (IE the [UmbrellaWHAM](https://github.com/mrnucleation/ClassyMC/wiki/SamplingType-::-UmbrellaWHAM) method requires a histogram of the number of times a given bin has been sampling) this function is used to keep track of these statistics.  This function is called after every move.
 
 ```
   subroutine UpdateStatistics(self, accept)
