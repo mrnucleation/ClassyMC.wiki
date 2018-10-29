@@ -15,3 +15,4 @@ The set command is used for defining and modifying general simulation variables 
 * [EnergyUnits](https://github.com/mrnucleation/ClassyMC/wiki/Set-::-EnergyUnits)
 * [Moves](https://github.com/mrnucleation/ClassyMC/wiki/Set-::-Moves)
 * NeighSkin
+* [RNG_Seed](https://github.com/mrnucleation/ClassyMC/wiki/Set-::-RNG_Seed)
