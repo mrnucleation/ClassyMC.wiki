@@ -29,7 +29,7 @@ From this input Box-1 will now be a cubic box and Box-2 will be an ortho-normal 
 
 ## Object Types
 
-* Analysis
+* [Analysis](https://github.com/mrnucleation/ClassyMC/wiki/Create-::-Analysis)
 * [Boxes](https://github.com/mrnucleation/ClassyMC/wiki/Create-::-Boxes)
 * [Moves](https://github.com/mrnucleation/ClassyMC/wiki/Create-::-Moves)
 * [Trajectory](https://github.com/mrnucleation/ClassyMC/wiki/Create-::-Trajectory)
