@@ -4,7 +4,7 @@ This Trajectory style outputs the coordinates of the system in a [LAMMPS](https:
 
 **Format:**
 ``` 
-  dump (box number) (output frequency) "FILENAME"
+  dump (box number) (output frequency) "FILEPATH"
 ```
 
 **Example:**
