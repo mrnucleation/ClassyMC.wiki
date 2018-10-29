@@ -14,7 +14,7 @@ End_Create
 
 **Analysis Styles:**
 
-* dump
-* xyz
+* [dump]((https://github.com/mrnucleation/ClassyMC/wiki/Trajectory-::-Dump)
+* [xyz](https://github.com/mrnucleation/ClassyMC/wiki/Trajectory-::-XYZ)
 
 
