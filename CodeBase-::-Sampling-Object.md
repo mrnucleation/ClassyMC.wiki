@@ -1,6 +1,6 @@
 # CodeBase :: Sampling Object
 
-The Sampling object class controls how different moves are accepted or rejected. This is the class which the Metropolis and Umbrella Sampling acceptance rules are derived from.  To create a new sampling method
+The Sampling object class controls the acceptance rule which governors the simulation. This is the class which the Metropolis and Umbrella Sampling acceptance rules are derived from.  To create a new sampling method
 
 ```
   use Template_AcceptRule, only: AcceptRule
