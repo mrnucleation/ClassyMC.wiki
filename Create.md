@@ -31,5 +31,6 @@ From this input Box-1 will now be a cubic box and Box-2 will be an ortho-normal 
 
 * [Analysis](https://github.com/mrnucleation/ClassyMC/wiki/Create-::-Analysis)
 * [Boxes](https://github.com/mrnucleation/ClassyMC/wiki/Create-::-Boxes)
+* [Constraint](https://github.com/mrnucleation/ClassyMC/wiki/Create-::-Constraint)
 * [Moves](https://github.com/mrnucleation/ClassyMC/wiki/Create-::-Moves)
 * [Trajectory](https://github.com/mrnucleation/ClassyMC/wiki/Create-::-Trajectory)
