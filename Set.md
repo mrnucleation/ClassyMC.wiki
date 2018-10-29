@@ -10,8 +10,8 @@ The set command is used for defining and modifying general simulation variables 
 
 **Modifiable Variables:**
 
-* DistUnits
+* [DistUnits](https://github.com/mrnucleation/ClassyMC/wiki/Set-::-DistUnits)
 * [Cycles](https://github.com/mrnucleation/ClassyMC/wiki/Set-::-Cycles)
-* EnergyUnits
+* [EnergyUnits](https://github.com/mrnucleation/ClassyMC/wiki/Set-::-EnergyUnits)
 * [Moves](https://github.com/mrnucleation/ClassyMC/wiki/Set-::-Moves)
 * NeighSkin
