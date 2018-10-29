@@ -56,7 +56,7 @@ The DiffECalc routine is the one called in the middle of the simulation to get t
     real(dp), intent(inOut) :: E_Diff 
     logical, intent(out) :: accept  <--Accept/Reject flag.  Can be used for early rejection schemes.
 ```
-It is recommended that this function is streamlined and optimized since this is typically one of the most computationally expensive parts of the code. Since different moves will pass different Perturbation types this function must be able to handle a different perturbation type in order to work with the full Classy Library of moves.  An example of a way to handle the perturbation type is this is
+It is recommended that this function is streamlined and optimized since this is typically one of the most computationally expensive parts of the code. Since different moves will pass different Perturbation types this function must be able to handle a different perturbation type in order to work with the full Classy Library of moves.  An example of a way to handle the perturbation type is found in the LJ_Cut pair style file.
 ```
     select type(disp)
       class is(Displacement)
@@ -73,6 +73,9 @@ It is recommended that this function is streamlined and optimized since this is 
         write(*,*) "Unknown Perturbation Type Encountered by the LJ_Cut Pair Style."
     end select
 ```
+
+This scheme passes the perturbation based on class to dedicated functions which are designed to optimally compute the energy difference for a given perturbation type.  While this is not required, it is encouraged whenever possible.  
+
 ### ProcessIO
 
 The ProcessIO handles input passed into the function from the Forcefield blocks in the input script.  This is used to assign forcefield parameters
