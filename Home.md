@@ -14,4 +14,5 @@ This code is open source and may be used freely so long as any published work th
 Topics:
 
 1. [Script Interface and how to use ClassyMC](https://github.com/mrnucleation/ClassyMC/wiki/Script-Interface-and-Running-a-Simulation)
-2. [Code Base and how to expand ClassyMC's functionality](https://github.com/mrnucleation/ClassyMC/wiki/CodeBase-::-How-to-Add-New-Forcefields,-Move-Types,-or-other-Features-to-Classy)
+2. [Commands](https://github.com/mrnucleation/ClassyMC/wiki/Commands)
+3. [Code Base and how to expand ClassyMC's functionality](https://github.com/mrnucleation/ClassyMC/wiki/CodeBase-::-How-to-Add-New-Forcefields,-Move-Types,-or-other-Features-to-Classy)
