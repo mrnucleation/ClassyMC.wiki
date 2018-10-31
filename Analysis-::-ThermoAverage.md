@@ -9,6 +9,4 @@
 
 ## Modifiable parameters
 
-## Modifiable parameters
-
 (None)
