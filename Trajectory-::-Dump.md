@@ -10,6 +10,7 @@ This Trajectory style outputs the coordinates of the system in a [LAMMPS](https:
 **Example:**
 ``` 
   dump 1 100 "MyDump.lammpstrj"
+  dump 1 100 "MyDump&.lammpstrj"
 ```
 
-
+Note: If the & character is used within a file name this is automatically replaced with the thread ID when running in parallel. This directs each thread to output to it's own trajectory file and is recommended when running in "embarrassingly parallel" mode
