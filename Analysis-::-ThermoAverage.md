@@ -7,6 +7,14 @@
   ThermoAverage (Box Number) (Thermo Variable) (Average Frequency in #Cycles)
 ```
 
-## Modifiable parameters
+**Examples:**
+```
+  ThermoAverage 1 density 1000
+```
 
-(None)
+## Thermo Keywords
+
+* density
+* energy
+* enthalpy
+* pressure
