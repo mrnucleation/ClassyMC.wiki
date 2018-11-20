@@ -8,6 +8,8 @@ The UmbrellaWHAM sampling method uses a combined Umbrella Sampling/Weighted Hist
   SamplingType UmbrellaWHAM
 ```
 
+In addition to the sampling keyword several variables must be set in order to use this method properly. 
+
 ## Modifiable parameters
 
 analysis
