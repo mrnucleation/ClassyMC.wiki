@@ -14,4 +14,4 @@ End_Create
 
 **Analysis Styles:**
 
-
+* [ThermoAverage](https://github.com/mrnucleation/ClassyMC/wiki/Analysis-::-ThermoAverage)
