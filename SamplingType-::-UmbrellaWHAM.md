@@ -10,4 +10,8 @@ The UmbrellaWHAM sampling method uses a combined Umbrella Sampling/Weighted Hist
 
 ## Modifiable parameters
 
-(None)
+analysis
+biasvariables
+bounds
+reference
+whamfreq
