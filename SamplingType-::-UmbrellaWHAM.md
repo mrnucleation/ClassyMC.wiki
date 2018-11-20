@@ -12,8 +12,8 @@ In addition to the sampling keyword several variables must be set in order to us
 
 ## Modifiable parameters
 
-analysis
-biasvariables
-bounds
-reference
-whamfreq
+* analysis
+* biasvariables
+* bounds
+* reference
+* whamfreq
