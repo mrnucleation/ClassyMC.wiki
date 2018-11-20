@@ -18,6 +18,8 @@ In addition to the sampling keyword several modify commands must be used in orde
   modify Sampling whamfreq 100000 #Update frequency. Setting this too small can cause sampling issues.  
 ```
 
+The code automatically outputs the Biasing Potential, WHAM estimate, and histogram information.  Both the Biasing Potential and WHAM estimate should equal the true free energy.  However, in practice the Biasing Potential gives a better estimate initial sampling while the WHAM does better when the biasing potential is nearly converged. 
+
 ## Modifiable parameters
 
 * analysis
