@@ -1,6 +1,6 @@
 ### Analysis :: ThermoAverage
 
-
+Averages a given thermodynamical variable over the length of the simulation. 
 
 **Format:**
 ```
