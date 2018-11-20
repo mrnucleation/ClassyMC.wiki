@@ -8,7 +8,15 @@ The UmbrellaWHAM sampling method uses a combined Umbrella Sampling/Weighted Hist
   SamplingType UmbrellaWHAM
 ```
 
-In addition to the sampling keyword several variables must be set in order to use this method properly. 
+In addition to the sampling keyword several modify commands must be used in order to use this method properly. 
+
+```
+  modify Sampling biasvariables 1 #Number of Biasing Variables
+  modify Sampling analysis 1 2 #Assigns biasing variable 1 to get information from Analysis Module 2
+  modify Sampling bounds 1 9 1.0 10.0 #Format: (Bias Variable) (# Bins) (Var Min) (Var Max)
+  modify Sampling reference 1.0 # Reference bin. Defined to have DG=0.0 and all other bins are relative to this bin
+  modify Sampling whamfreq 100000 #Update frequency. Setting this too small can cause sampling issues.  
+```
 
 ## Modifiable parameters
 
