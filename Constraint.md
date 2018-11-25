@@ -9,3 +9,4 @@ The Constraint class of function are essentially early rejection criteria that c
 
 ## Constraint Styles
 
+* (DistCriteria)[https://github.com/mrnucleation/ClassyMC/wiki/Constraint-::-DistCriteria]
