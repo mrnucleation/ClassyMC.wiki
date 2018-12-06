@@ -1,6 +1,6 @@
 ## Create :: Analysis
 
-
+The analysis class of objects is used to calculate and compute a wide variety of properties during the course of the simulation.  This can also be used for computation of reaction coordinates to use during biased sampling. 
 
 **Format:**
 ``` 
