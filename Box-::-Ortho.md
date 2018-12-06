@@ -4,10 +4,10 @@ The Ortho style of simulation box is a orthogonal periodic box where each side c
 
 ## Coordinate File Format
 
-'''
+```
 boxtype ortho
 dimension  (X Length) (Y Length) (Z Length)
-'''
+```
 
 ## Modifiable parameters
 
