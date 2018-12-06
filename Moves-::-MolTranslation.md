@@ -54,3 +54,12 @@ Sets the initial maximum displacement.  If TuneMax is set to false this number w
 The Proportional Flag will dynamically adjust the Box Selection Probability to match the current number of molecules in a given box.  For example of Box 1 has 200 molecules while Box 2 has 100 this move will select the box at a 200/100 ratio or a 2 to 1. 
 
 This is useful if the number of molecules in a given box is significantly larger than the other box.  For example during a Gibbs Ensemble the vapor box typically has far fewer molecules than the liquid. 
+
+### UpdateFreq
+
+```
+  modify (moveID) UpdateFreq (# of Cycles between updates)
+                            
+```
+
+If TuneMax is set to True, the Max Displacement will be tuned every N number of cycles. Tuning too frequently can cause erratic results while doing it infrequently will may the TuneMax feature insignificant. 
