@@ -15,7 +15,7 @@ This move with not change internal geometry of a molecule and thus can be used f
 
 ## Modifiable Parameters
 
-# TuneMax
+### TuneMax
 ```
   modify (moveID) tunemax (True/False)
                             
@@ -24,7 +24,7 @@ This move with not change internal geometry of a molecule and thus can be used f
 If set to true the program will attempt to automatically change the maximum displacement distance based on the acceptance rate. It will try this until either the dynamiclimit is reached or the target acceptance rate is met.  
 
 
-# Dynamiclimit
+### Dynamiclimit
 
 ```
   modify (moveID) tunemax (True/False)
