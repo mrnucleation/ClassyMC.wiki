@@ -9,7 +9,7 @@ To begin writing a module,  the user needs to import the base template for the t
 
 This makes the new forcefield type polymorphic to the template class and allows the code to use this forcefield interchangeably.
 
-Next the user must redirect the inherited the routine pointers to the ones contained within this module.
+Next the user must redirect the inherited routine pointers to the ones contained within this module.
 
 ```
  type, extends(forcefield) :: YourTypeNameHere
