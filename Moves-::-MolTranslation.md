@@ -27,8 +27,30 @@ If set to true the program will attempt to automatically change the maximum disp
 ### Dynamiclimit
 
 ```
-  modify (moveID) tunemax (True/False)
+  modify (moveID) Dynamiclimit (Distance in Angstroms)
                             
 ```
 
 Sets the maximum displacement limit that TuneMax will attempt.  It is recommended that this value be set to be smaller than the neighborlist cutoff so that neighborlist updates inbetween neighorlist rebuilds will not be needed. 
+
+
+### MaxDisplace
+
+```
+  modify (moveID) MaxDisplace (Distance in Angstroms)
+                            
+```
+
+Sets the initial maximum displacement.  If TuneMax is set to false this number will remain unchanged throughout the simulation.  If TuneMax is set to true this number will by dynamically set. 
+
+
+### Proportional
+
+```
+  modify (moveID) proportional (True/False)
+                            
+```
+
+The Proportional Flag will dynamically adjust the Box Selection Probability to match the current number of molecules in a given box.  For example of Box 1 has 200 molecules while Box 2 has 100 this move will select the box at a 200/100 ratio or a 2 to 1. 
+
+This is useful if the number of molecules in a given box is significantly larger than the other box.  For example during a Gibbs Ensemble the vapor box typically has far fewer molecules than the liquid. 
