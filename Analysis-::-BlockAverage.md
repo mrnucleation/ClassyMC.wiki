@@ -4,7 +4,7 @@ Performs a block based average of a given thermodynamical variable over the leng
 
 **Format:**
 ```
-  ThermoAverage (Box Number) (Thermo Variable) (Average Frequency in #Cycles) //
+  ThermoAverage (Box Number) (Thermo Variable) (Average Frequency in #Cycles) ->>>
                             (Block Size in #Cycles) (FileName)
 ```
 
