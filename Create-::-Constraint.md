@@ -14,7 +14,7 @@ Create Constraint (Box Number)
 End_Create
 ```
 
-** Constraint Styles:**
+**Constraint Styles:**
 
 * [DistanceCriteria]()
 * [HardWall]()
