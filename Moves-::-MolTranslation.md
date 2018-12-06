@@ -34,6 +34,16 @@ If set to true the program will attempt to automatically change the maximum disp
 Sets the maximum displacement limit that TuneMax will attempt.  It is recommended that this value be set to be smaller than the neighborlist cutoff so that neighborlist updates inbetween neighorlist rebuilds will not be needed. 
 
 
+
+### DynamicTarget
+
+```
+  modify (moveID) Dynamiclimit (Target Acceptance Rate)
+                            
+```
+
+Sets the target acceptance rate that the TuneMax feature will attempt to reach.  For example if set to 50% the code will scale the Maximum Displacement until a 50% acceptance rate is reached. 
+
 ### MaxDisplace
 
 ```
