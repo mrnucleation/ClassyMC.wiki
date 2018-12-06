@@ -16,3 +16,6 @@ End_Create
 
 **Move Styles:**
 
+
+* (BasicSwap)[https://github.com/mrnucleation/ClassyMC/wiki/Moves-::-BasicSwap]
+* (MolTranslation)[https://github.com/mrnucleation/ClassyMC/wiki/Moves-::-MolTranslation]
