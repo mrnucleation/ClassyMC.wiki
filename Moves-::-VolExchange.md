@@ -23,7 +23,7 @@ This parameter defines if the attempted change in volume is performed linearly o
 ### MaxDV
 
 ```
-  modify (moveID) MaxDV (Distance in Angstroms)
+  modify (moveID) MaxDV (Maximum Change in Volume)
                             
 ```
 
