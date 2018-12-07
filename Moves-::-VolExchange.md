@@ -1,6 +1,6 @@
 ### Moves :: VolExchange
 
-The VolExchange is a MultiBox variant of the [IsoVol](https://github.com/mrnucleation/ClassyMC/wiki/Moves-::-IsoVol) a Monte Carlo move designed for the Isobaric ensemble. This move selects two boxes, scaling one by a randomly selected +dV value and the other box is scaled by an equivalent -dV value.  This move is designed to work with ensembles such as the Gibbs Ensemble.
+The VolExchange is a MultiBox variant of the [IsoVol](https://github.com/mrnucleation/ClassyMC/wiki/Moves-::-IsoVol) Monte Carlo move designed for the Isobaric ensemble. This move selects two boxes, scaling one by a randomly selected +dV value and the other box is scaled by an equivalent -dV value.  This move is designed to work with ensembles such as the Gibbs Ensemble.
 
 This move conserves total volume between two or more boxes. 
 
