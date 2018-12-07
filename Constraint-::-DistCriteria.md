@@ -19,3 +19,6 @@ The Aggregation-Volume-Bias Monte Carlo approach for cluster sampling requires a
 (None)
 
 ## References
+
+["Improved Monte Carlo Scheme for Efficient Particle Transfer in Heterogeneous Systems in the Grand Canonical Ensemble: Application to Vapor–Liquid Nucleation"](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.5b00466)  J. Chem. Theory Comput., 2015, 11 (9), pp 4023–4032
+DOI: 10.1021/acs.jctc.5b00466
