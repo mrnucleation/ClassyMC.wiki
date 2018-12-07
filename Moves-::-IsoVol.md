@@ -39,17 +39,17 @@ The choice of style will change how this value is used.  If the style is 'log' t
                             
 ```
 
-If set to true the program will attempt to automatically change the maximum displacement distance based on the acceptance rate. It will try this until either the dynamiclimit is reached or the target acceptance rate is met.  
+If set to true the program will attempt to automatically change the maximum volume change based on the acceptance rate. It will try this until either the dynamiclimit is reached or the target acceptance rate is met.  
 
 
 ### Dynamiclimit
 
 ```
-  modify (moveID) Dynamiclimit (Distance in Angstroms)
+  modify (moveID) Dynamiclimit (Maximum Volume Change)
                             
 ```
 
-Sets the maximum displacement limit that TuneMax will attempt.  It is recommended that this value be set to be smaller than the neighborlist cutoff so that neighborlist updates inbetween neighorlist rebuilds will not be needed. 
+Sets the maximum volume change limit that TuneMax will attempt.  It is recommended that this value be set to be smaller than the neighborlist cutoff so that neighborlist updates inbetween neighorlist rebuilds will not be needed. 
 
 
 ### DynamicTarget
@@ -70,4 +70,4 @@ Sets the target acceptance rate that the TuneMax feature will attempt to reach. 
                             
 ```
 
-If TuneMax is set to True, the Max Displacement will be tuned every N number of cycles as defined by this variable. Tuning too frequently can cause erratic results while doing it infrequently will may the TuneMax feature insignificant. 
+If TuneMax is set to True, the Max Volume Change will be tuned every N number of cycles as defined by this variable. Tuning too frequently can cause erratic results while doing it infrequently will may the TuneMax feature insignificant. 
