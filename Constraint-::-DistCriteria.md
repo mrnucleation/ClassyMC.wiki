@@ -22,3 +22,6 @@ The Aggregation-Volume-Bias Monte Carlo approach for cluster sampling requires a
 
 ["Improved Monte Carlo Scheme for Efficient Particle Transfer in Heterogeneous Systems in the Grand Canonical Ensemble: Application to Vapor–Liquid Nucleation"](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.5b00466)  J. Chem. Theory Comput., 2015, 11 (9), pp 4023–4032
 DOI: 10.1021/acs.jctc.5b00466
+
+["Simulating Vapor−Liquid Nucleation of Water:  A Combined Histogram-Reweighting and Aggregation-Volume-Bias Monte Carlo Investigation for Fixed-Charge and Polarizable Models"](https://pubs.acs.org/doi/abs/10.1021/jp0463722) J. Phys. Chem. A, 2005, 109 (6), pp 1137–1145
+DOI: 10.1021/jp0463722
