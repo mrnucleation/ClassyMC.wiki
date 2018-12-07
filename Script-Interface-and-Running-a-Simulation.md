@@ -18,3 +18,9 @@ The input script allows users to use a slightly more free form format.  Blank li
 # This is a comment
 set moves 1000 #This also is a comment
 ```
+
+ClassyMC will ignore anything past the # symbol. This is applies to input scripts, configuration files, and forcefield files. So feel free to use comments and white space where appropriate. 
+
+
+## Defining Objects
+
