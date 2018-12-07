@@ -2,7 +2,7 @@
 
 The IsoVol is a Monte Carlo move designed for the Isobaric ensemble. This move uniformly scales the box vectors to change the volume. 
 
-**Note: This move should not be carelessly used with Swap moves. There is no uPT ensemble without a set of special conditions met. An example of this is an ensemble such as the Gibb's Ensemble which couples two boxes to overcome the uPT problem. Consult your favorite statistical mechanics for more information as to why this can be a bad idea if done incorrectly.**
+**Note: This move should not be carelessly used with Swap moves. There is no uPT ensemble without a set of special conditions met. An example of this is an ensemble such as the Gibb's Ensemble which couples two boxes to overcome the uPT problem by coupling the total volume and number of particles between two boxes. Consult your favorite statistical mechanics resource for more information as to why this can be a bad idea if done incorrectly.**
 
 
 **Create Block Format:**
@@ -25,13 +25,13 @@ This parameter defines if the attempted change in volume is performed linearly o
 ### MaxDV
 
 ```
-  modify (moveID) MaxDV (Distance in Angstroms)
+  modify (moveID) MaxDV (Maximum Volume Change)
                             
 ```
 
 Sets the initial maximum volume change.  If TuneMax is set to false this number will remain unchanged throughout the simulation.  If TuneMax is set to true this number will by dynamically set. 
 
-The choice of style will change how this value is used.  If the style is 'log' then this will correspond to the range (exp(-max), exp(max)) while if it is linear it will correspond to (-max, max).
+The choice of style will change how this value is used.  If the style is 'log' then this will correspond to the range (exp(-max), exp(max)) while if it is linear it will correspond to (-max, max).  
 
 ### TuneMax
 ```
