@@ -72,4 +72,4 @@ This is useful if the number of molecules in a given box is significantly larger
                             
 ```
 
-If TuneMax is set to True, the Max Displacement will be tuned every N number of cycles. Tuning too frequently can cause erratic results while doing it infrequently will may the TuneMax feature insignificant. 
+If TuneMax is set to True, the Max Displacement will be tuned every N number of cycles as defined by this variable. Tuning too frequently can cause erratic results while doing it infrequently will may the TuneMax feature insignificant. 
