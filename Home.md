@@ -1,4 +1,4 @@
-Welcome to the Classy wiki!
+Welcome to the ClassyMC wiki!
 
 This code was developed at Argonne National Laboratory as a general purpose Molecular Monte Carlo (MMC) code. MMC is a powerful sampling technique for molecular systems that is capable of sampling equilibrium phenomena in classical molecular systems. MMC naturally compliments traditional Molecular Dynamics (MD) simulations in that one can bias the system to sample steady state properties that occur far too slow for current MD algorithms to sample while at the same time retaining the correct statistical properties.  
 
