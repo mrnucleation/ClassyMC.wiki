@@ -7,7 +7,7 @@ To begin running a ClassyMC simulation, one must provide an simulation script th
 2. The forcefield/energy calculator must be specified. This also includes molecular topologies which are defined in the forcefield input file.
 3. A set of Monte Carlo moves must be used to actually move the system.
 
-Once these 
+Once these have been defined, a simulation can be carried out.
 
 
 ## Script Format
@@ -24,3 +24,4 @@ ClassyMC will ignore anything past the # symbol. This is applies to input script
 
 ## Defining Objects
 
+ClassyMC makes use of a command block system to define various simulation objects.  This is similar to open and close statements in regular programming languages for objects such as **do** or **if** statements.
