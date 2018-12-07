@@ -53,7 +53,7 @@ Sets the target acceptance rate that the TuneMax feature will attempt to reach. 
 
 Sets the initial maximum rotation.  If TuneMax is set to false this number will remain unchanged throughout the simulation.  If TuneMax is set to true this number will by dynamically set. 
 
-This value can not be set higher than the value pi since that may cause inadvertent biasing. 
+This value can not be set higher than the value pi since that will change the detailed balance condition. 
 
 
 ### UpdateFreq
