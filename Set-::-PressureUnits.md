@@ -18,5 +18,5 @@ This command sets the energy units that all output energies will be given in.
 * bar (Default)
 * atm
 * mmhg
-* lj
+* LJ
 * Pa
