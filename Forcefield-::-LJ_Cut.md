@@ -8,7 +8,7 @@ A Monte Carlo implimentation of a basic Lennard-Jones model using a spherical cu
                             
 ```
 
-##Force Field Parameters
+## Force Field Parameters
 
 * Episilon
 * Sigma
