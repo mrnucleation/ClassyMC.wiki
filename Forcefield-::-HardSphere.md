@@ -1,8 +1,6 @@
 # Forcefield :: HardSphere
 
-Basic HardSphere model. 
-
-THis eff
+A Monte Carlo implimentation of a basic HardSphere model. Primarily used as a system which many of the physical properties are derivable by hand which makes it useful for testing sampling methods for accuracy. 
 
 
 **Forcefield Create Format:**
