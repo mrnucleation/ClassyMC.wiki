@@ -11,7 +11,7 @@ A Monte Carlo implimentation of a basic HardSphere model. Primarily used as a sy
 
 ##Parameters
 
-*rMin
+* rMin
 
 
 **Forcefield Definition Block Format:**
