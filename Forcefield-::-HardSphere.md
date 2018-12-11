@@ -9,6 +9,11 @@ A Monte Carlo implimentation of a basic HardSphere model. Primarily used as a sy
                             
 ```
 
+##Parameters
+
+*rMin
+
+
 **Forcefield Definition Block Format:**
 ```
   (Atom Type) (r-Minimum value) 
