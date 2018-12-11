@@ -9,9 +9,9 @@ A Monte Carlo implimentation of a basic HardSphere model. Primarily used as a sy
                             
 ```
 
-##Parameters
+##Force Field Parameters
 
-* rMin
+* R-Min 
 
 
 **Forcefield Definition Block Format:**
