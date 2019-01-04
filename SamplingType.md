@@ -12,6 +12,7 @@ This must be set by the user.  It is recommended to use Metropolis as a default.
 ## Sampling Styles
 
 * [AcceptAll](https://github.com/mrnucleation/ClassyMC/wiki/SamplingType-::-AcceptAll)
+* [AcceptNone](https://github.com/mrnucleation/ClassyMC/wiki/SamplingType-::-AcceptNone)
 * [Metropolis](https://github.com/mrnucleation/ClassyMC/wiki/SamplingType-::-Metropolis)
 * [Min](https://github.com/mrnucleation/ClassyMC/wiki/SamplingType-::-Min)
 * Umbrella
