@@ -4,14 +4,14 @@ Performs a block based average of a given thermodynamical variable over the leng
 
 **Format:**
 ```
-  ThermoAverage (Box Number) (Thermo Variable) (Average Frequency in #Cycles) (Block Size in #Cycles) (FileName)
+  BlockAverage (Box Number) (Thermo Variable) (Average Frequency in #Cycles) (Block Size in #Cycles) (FileName)
                             
 ```
 
 **Examples:**
 ```
-  ThermoAverage 1 density 1 1000 "mydensity.dat"
-  ThermoAverage 1 density 1 1000 "mydensity&.dat"
+  BlockAverage 1 density 1 1000 "mydensity.dat"
+  BlockAverage 1 density 1 1000 "mydensity&.dat"
 ```
 
 ## Special Note
