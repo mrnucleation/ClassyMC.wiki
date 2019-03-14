@@ -11,10 +11,10 @@ The variables being modified are unique to each object.
 
 For a list of specific commands that modify can be used for, please see each specific structure for it's own variable list. 
 
-## Modifiable Objects
+## Modifiable Object Types
 
 * Analysis
 * Box
 * Move
 * Sampling
-
+* Trajectory
