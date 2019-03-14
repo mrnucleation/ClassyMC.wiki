@@ -14,7 +14,7 @@ For a list of specific commands that modify can be used for, please see each spe
 ## Modifiable Objects
 
 * Analysis
+* Box
 * Move
 * Sampling
-
 
