@@ -16,6 +16,8 @@ End_Create
 
 **Constraint Styles:**
 
-* [DistanceCriteria]()
-* [HardWall]()
-
+* [DistanceCriteria](https://github.com/mrnucleation/ClassyMC/wiki/Constraint-::-DistCriteria)
+* [EnergyCeiling(https://github.com/mrnucleation/ClassyMC/wiki/Constraint-::-EnergyCeiling)
+* [EnergyFloor(https://github.com/mrnucleation/ClassyMC/wiki/Constraint-::-EnergyFloor)
+* [FreezeType](https://github.com/mrnucleation/ClassyMC/wiki/Constraint-::-FreezeType)
+* [HardWall](https://github.com/mrnucleation/ClassyMC/wiki/Constraint-::-HardWall)
