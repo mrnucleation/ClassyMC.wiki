@@ -2,7 +2,7 @@
 
 Collects an energy histogram of a specified simulation box and outputs it to a file. 
 
-Currently does not support separating histograms by system size. The input energies will use the same units that are defined by the **set energyunit** command. 
+Currently does not support separating histograms by system size. The input energies will use the same units that are defined by the [set energyunit](https://github.com/mrnucleation/ClassyMC/wiki/Set-::-EnergyUnits) command. 
 
 **Format:**
 ```
