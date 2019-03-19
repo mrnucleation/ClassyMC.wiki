@@ -17,7 +17,7 @@ This move with not change internal geometry of a molecule and thus can be used f
 
 ### TuneMax
 ```
-  modify (moveID) tunemax (True/False)
+  modify move (moveID) tunemax (True/False)
                             
 ```
 
@@ -27,7 +27,7 @@ If set to true the program will attempt to automatically change the maximum disp
 ### Dynamiclimit
 
 ```
-  modify (moveID) Dynamiclimit (Distance in Angstroms)
+  modify move (moveID) Dynamiclimit (Distance in Angstroms)
                             
 ```
 
@@ -38,7 +38,7 @@ Sets the maximum displacement limit that TuneMax will attempt.  It is recommende
 ### DynamicTarget
 
 ```
-  modify (moveID) Dynamiclimit (Target Acceptance Rate)
+  modify move (moveID) Dynamiclimit (Target Acceptance Rate)
                             
 ```
 
@@ -47,7 +47,7 @@ Sets the target acceptance rate that the TuneMax feature will attempt to reach. 
 ### MaxDisplace
 
 ```
-  modify (moveID) MaxDisplace (Distance in Angstroms)
+  modify move (moveID) MaxDisplace (Distance in Angstroms)
                             
 ```
 
@@ -57,7 +57,7 @@ Sets the initial maximum displacement.  If TuneMax is set to false this number w
 ### Proportional
 
 ```
-  modify (moveID) proportional (True/False)
+  modify move (moveID) proportional (True/False)
                             
 ```
 
@@ -68,7 +68,7 @@ This is useful if the number of molecules in a given box is significantly larger
 ### UpdateFreq
 
 ```
-  modify (moveID) UpdateFreq (# of Cycles between updates)
+  modify move (moveID) UpdateFreq (# of Cycles between updates)
                             
 ```
 
