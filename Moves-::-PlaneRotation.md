@@ -19,7 +19,7 @@ This move with not change internal geometry of a molecule and thus can be used f
 ### MaxRotate
 
 ```
-  modify (moveID) MaxRotate (Distance in Angstroms)
+  modify move (moveID) MaxRotate (Distance in Angstroms)
                             
 ```
 
@@ -40,7 +40,7 @@ If set to true the program will attempt to automatically change the maximum disp
 ### Dynamiclimit
 
 ```
-  modify (moveID) Dynamiclimit (Distance in Angstroms)
+  modify move (moveID) Dynamiclimit (Distance in Angstroms)
                             
 ```
 
@@ -52,7 +52,7 @@ This value can not be set higher than the value pi since that will change the de
 ### DynamicTarget
 
 ```
-  modify (moveID) Dynamiclimit (Target Acceptance Rate)
+  modify move (moveID) Dynamiclimit (Target Acceptance Rate)
                             
 ```
 
@@ -62,7 +62,7 @@ Sets the target acceptance rate that the TuneMax feature will attempt to reach. 
 ### UpdateFreq
 
 ```
-  modify (moveID) UpdateFreq (# of Cycles between updates)
+  modify move (moveID) UpdateFreq (# of Cycles between updates)
                             
 ```
 
