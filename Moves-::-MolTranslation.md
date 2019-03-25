@@ -38,7 +38,7 @@ Sets the maximum displacement limit that TuneMax will attempt.  It is recommende
 ### DynamicTarget
 
 ```
-  modify move (moveID) Dynamiclimit (Target Acceptance Rate)
+  modify move (moveID) DynamicTarget (Target Acceptance Rate)
                             
 ```
 
