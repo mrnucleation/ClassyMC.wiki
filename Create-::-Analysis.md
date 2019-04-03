@@ -16,4 +16,5 @@ End_Create
 
 * [BlockAverage](https://github.com/mrnucleation/ClassyMC/wiki/Analysis-::-BlockAverage)
 * [ClusterSize](https://github.com/mrnucleation/ClassyMC/wiki/Analysis-::-ClusterSize)
+* [RDF](https://github.com/mrnucleation/ClassyMC/wiki/Analysis-::-RDF)
 * [ThermoAverage](https://github.com/mrnucleation/ClassyMC/wiki/Analysis-::-ThermoAverage)
