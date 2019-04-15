@@ -2,8 +2,9 @@
 
 Elementary translation move that moves an entire molecule randomly.  This move uses a uniform distribution.  
 
-This move with not change internal geometry of a molecule and thus can be used for both ridgid and flexible models a
+This move with not change internal geometry of a molecule and thus can be used for both ridgid and flexible models.
 
+Note: There is no control over which directions the algorithm will use (IE x,y, and z are all possible).  To enforce a 2D or 1D dimensionality use the [Moves::PlaneTranslate](https://github.com/mrnucleation/ClassyMC/wiki/Moves-::-PlaneTranslate) move.
 
 
 **Create Block Format:**
