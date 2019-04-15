@@ -10,12 +10,22 @@ This move with not change internal geometry of a molecule and thus can be used f
 
 **Create Block Format:**
 ```
-  MolTranslation (Relative Move Probability)
+  PlaneTranslate (Relative Move Probability)
                             
 ```
 
 
 ## Modifiable Parameters
+
+
+
+### Directions
+```
+  modify move (moveID) directions (X True/False) (Y True/False) (Z True/False)
+                            
+```
+
+This directive can control which axis directions are allowed by this move. 
 
 ### TuneMax
 ```
