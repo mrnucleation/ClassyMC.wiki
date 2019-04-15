@@ -7,7 +7,7 @@ This move can be set to exclude movement in any of the x,y, or z directions whic
 
 **Create Block Format:**
 ```
-  PlaneTranslate (Relative Move Probability)
+  PlaneTranslation (Relative Move Probability)
                             
 ```
 
