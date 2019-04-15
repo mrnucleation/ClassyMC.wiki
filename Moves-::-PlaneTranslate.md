@@ -1,11 +1,8 @@
 ### Moves :: PlaneTranslate
 
-Elementary translation move that moves an entire molecule randomly.  This move uses a uniform distribution.  
+Elementary translation move that moves an entire molecule randomly.  This move uses a uniform distribution. This move with not change internal geometry of a molecule and thus can be used for both ridgid and flexible models.
 
-Unlike the 
-
-This move with not change internal geometry of a molecule and thus can be used for both ridgid and flexible models.
-
+This move can be set to exclude movement in any of the x,y, or z directions which can be useful for constraining a system along a 2D plane or 1D line. 
 
 
 **Create Block Format:**
