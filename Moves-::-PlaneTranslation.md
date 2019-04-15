@@ -1,4 +1,4 @@
-### Moves :: PlaneTranslate
+### Moves :: PlaneTranslation
 
 Elementary translation move that moves an entire molecule randomly.  This move uses a uniform distribution. This move with not change internal geometry of a molecule and thus can be used for both ridgid and flexible models.
 
