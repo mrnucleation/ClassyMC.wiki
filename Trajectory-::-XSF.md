@@ -10,6 +10,7 @@ This Trajectory style periodically outputs the coordinates of the system in an x
 **Examples:**
 ``` 
   xsf 1 100 "MyDump.xsf"
+  xsf 1 100 "MyFolder/MyDump.xsf"
   xsf 1 100 "MyDump&.xsf"
 ```
 
