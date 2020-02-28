@@ -16,6 +16,6 @@ End_Create
 
 **Move Styles:**
 
-
+* [AVBMC](https://github.com/mrnucleation/ClassyMC/wiki/Moves-::-AVBMC)
 * [BasicSwap](https://github.com/mrnucleation/ClassyMC/wiki/Moves-::-BasicSwap)
 * [MolTranslation](https://github.com/mrnucleation/ClassyMC/wiki/Moves-::-MolTranslation)
