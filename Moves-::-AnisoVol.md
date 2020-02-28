@@ -7,7 +7,7 @@ The AnisoVol is a Monte Carlo move designed for the Isobaric ensemble. This move
 
 **Create Block Format:**
 ```
-  AnIsoVol (Relative Move Probability)
+  AnisoVol (Relative Move Probability)
                             
 ```
 
