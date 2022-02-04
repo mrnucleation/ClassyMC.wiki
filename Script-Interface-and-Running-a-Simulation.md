@@ -7,7 +7,7 @@ To begin running a ClassyMC simulation, one must provide an simulation script th
 2. The forcefield/energy calculator must be specified. This also includes molecular topologies which are defined in the forcefield input file.
 3. A set of Monte Carlo moves must be used to actually move the system.
 
-Once these have been defined, a simulation can be carried out.
+Once these have been defined, a simulation can be carried out by issuing the "Run" command.
 
 
 ## Script Format
@@ -31,4 +31,15 @@ ClassyMC makes use of a command block system to define various simulation object
      fromfile "MyStructure.clssy" #This creates Box 1 by reading MyStructure.clssy
      fromfile "MyOtherFile.clssy" #This creates Box 2 by reading MyOtherFile.clssy
   End_Create
+```
+
+This style of block is used to create the Moves, Boxes, Analysis, Trajectory, etc. objects used to define the simulation environment. 
+
+## Modifying Object Parameters.
+
+To set things such as the temperature, pressure, chemical potential, or other simulation parameters one can use the modify key word to
+
+```
+  modify box 1 temperature 300 #Sets the temperature variable of box 1 to 300 Kelvin
+  modify box 1 chempotential 1 -12.02375108  #Sets the chemical potential variable of box 1
 ```
