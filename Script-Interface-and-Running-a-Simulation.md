@@ -24,4 +24,11 @@ ClassyMC will ignore anything past the # symbol. This is applies to input script
 
 ## Defining Objects
 
-ClassyMC makes use of a command block system to define various simulation objects.  This is similar to open and close statements in regular programming languages for objects such as **do** or **if** statements.
+ClassyMC makes use of a command block system to define various simulation objects.  This is similar to open and close statements in regular programming languages for objects such as **do** or **if** statements.  For example to create the simulation boxes for a dual box ensemble
+
+```
+  Create Boxes
+     fromfile "MyStructure.clssy" #This creates Box 1 by reading MyStructure.clssy
+     fromfile "MyOtherFile.clssy" #This creates Box 2 by reading MyOtherFile.clssy
+  End_Create
+```
